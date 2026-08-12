@@ -1,7 +1,7 @@
 # ⚡ Project "Overdrive" | Windows Tactical Optimizer
 
 <p align="center">
-  <img src="https://github.com/Loberia-Tactical-Group/.github/blob/main/profile/loberia_logo.png?raw=true" width="150" alt="Loberia Logo">
+  <img src="https://i.ibb.co/DP5nkYDZ/lobo.png?raw=true" width="150" alt="Loberia Logo">
 </p>
 
 > **"Power is nothing without control."** > High-performance PowerShell suite designed by **Loberia Tactical Group** to maximize hardware resources for CAD design, 3D rendering (SketchUp/Promob), and low-latency gaming.
